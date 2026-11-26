@@ -1,0 +1,174 @@
+
+
+.producto{
+   background-color:#ffffff;
+   padding: 25px;	
+   border: 2px solid #00BFFF;
+   margin: 20px;
+   box-shadow: 0 0 12px #00BFFF;
+}
+   
+button{
+   background-color: #FF6D00;
+   color: white;
+   padding: 25px;
+   border:none;
+   cursor: pointer;
+}
+
+button:hover{
+   background-color:#FFD600;
+   color:#003366;
+}
+
+.encabezado {
+    background-color:#00BFFF;
+    color: #FFD600;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 0 15px #00BFFF;
+}
+
+.encabezado img{
+   width:1100px;
+   height:400px;	
+   margin:2 auto;
+   border: 4px solid #00BFFF;
+}
+
+.titulo{
+   text-align:center;
+   color:#003366;
+   text-shadow: 1px 1px 3px #00BFFF;
+}
+
+.producto{
+   padding: 20px;
+   margin: 20px;
+   border: 2px solid #00BFFF;
+   text-align:center;
+   background-color:#F0FBFF;
+   box-shadow: 0 0 10px #00BFFF;
+}
+.producto3 img{
+	width:500px;
+    height:300px;	
+    margin:2 auto;
+	border: 4px solid #00BFFF;
+  }
+
+   
+
+.contenedor-flex {
+    display: flex;	
+    text-align:center;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap:20px;
+    padding:20px;
+    background-color:#E6F7FF;
+}
+
+.carrito{
+    background-color:#FFF9C4;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid #FF6D00;
+    box-shadow: 0 0 12px #FFD600;
+}
+
+.carrito ul {
+    list-style:none;
+    padding:0;
+}
+.carrito {
+    text-align:center;
+}
+
+
+
+
+/* MENÚ Y SUBENLACES */
+
+
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #FFF9C4;
+    border-bottom: 3px solid #FF6600;
+    box-shadow: 0 0 15px #FF6600;
+}
+
+.menu > ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 18px 18px;
+    color: #FF4500;
+    text-decoration: none;
+    font-family: 'Orbitron', sans-serif;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .25s;
+    text-shadow: 0 0 5px #FFA500;
+}
+
+.menu > ul > li > a:hover,
+.menu > ul > li:hover > a {
+    color: #FFFFFF;
+    background: #FF6600;
+    text-shadow: 0 0 10px #FFFFFF;
+    box-shadow: 0 0 15px #FF6600;
+}
+
+.producto img {
+    width:250px;
+    height:250px;
+}
+
+/* GALERIA DEL MANUAL */
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cuadro {
+    background-color: #F0FBFF;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #00BFFF;
+    text-align: center;
+    box-shadow: 0 0 10px #00BFFF;
+}
+
+.cuadro img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.cuadro h3 {
+    color: #003366;
+}
+
+.cuadro p {
+    color: #333333;
+    font-size: 15px;
+}

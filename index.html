@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PROMO VIAJES </title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+	<div class="encabezado">
+		<img src="airolineas.png">
+		
+	</div>	 
+
+
+	    <!-- MENÚ PRINCIPAL CON SUBENLACES -->
+    <nav class="menu">
+        <ul>
+			<li><a href="#">⌂ Promos Vuelos   </a></li>
+            <li><a href="pagina2.html">⌂ manual de istrucciones   </a></li>
+            <li class="dropdown">
+                <a href="pagina3.html">▣  marcas de vuelos ▾</a>
+              
+				<li><a href="pagina4.html">⌂  Un poco acerca de ... </a></li>
+			
+				<li><a href="pagina5.html">⌂ historia  </a></li>
+			
+			</li>
+
+        </ul>
+    </nav>
+	
+	
+	
+	<div class="contenedor-flex">
+	
+		<div class="producto">
+			<img src="SanAndres.jpg" alt="andres">
+			<h2>Viaje San Adres</h2>
+			<p> Precio: 120.000 </p>
+			
+			<button onclick="agregar('Andres',120000)">
+					Agregar al carrito
+			</button>
+		</div>
+		
+		<div class="producto">
+			<img src="bogota.jpg" alt="bogota">
+				<h2> Viaje Bogota </h2>
+				<p>Precio: $800.000 </p>
+				
+				<button onclick="agregar('Viaje',800000)">
+						Agregar al carrito
+				</button>
+		</div>
+			
+		<div class="producto"> 
+			<img src="cali.jpg" alt="000">
+			<h2> Viaje Cali </h2>
+			<p>Precio: 500.000 </p>
+			
+			<button onclick="agregar('Cali',500000)">
+					Agregar al carrito
+			</button>
+			
+		</div>
+					
+	</div>		
+	
+	<div class="carrito">
+		<h2> Mi Carrito De Compras </h2>
+			<ul id="lista-carrito"></ul>
+			
+			<h3>Total: $<span id="total">0</span></h3>
+			
+			<button onclick="vaciarCarrito()">
+					vaciar carrito
+			</button>
+			
+	</div>		
+
+		<script src="script.js">  </script>
+	
+</body>
+</html>
